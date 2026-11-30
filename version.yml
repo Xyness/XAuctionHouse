@@ -1,14 +1,13 @@
 # Version
-version: 2.0
+version: 2.1
 
 # Update date
-date: 21/11/2026
+date: 30/11/2026
 
 # Update notes
 update-notes:
-- "Real plugin now, the jar goes in plugins/ (needs XCore 2.0)"
-- "Fixed the server freezing when an auction ended"
-- "Fixed a way to claim items you didn't buy"
-- "Outbid players get the tax back too"
-- "Buy it now is on the drop key, with a confirmation"
-- "Shulkers and bundles are checked against blocked items"
+- "Needs XCore 2.1.1"
+- "New Configuration page in the dashboard, to edit config.yml from the browser"
+- "Menu buttons follow your menu files: move them anywhere and they keep working"
+- "A command of your own on a menu button does just that, without opening My Items as well"
+- "Where the confirm screen shows the item, and what replaces Confirm once it is gone, are set in confirm.yml"

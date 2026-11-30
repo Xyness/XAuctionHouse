@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://builtbybit.com/resources/xauctionhouse.103084/"><img src="https://img.shields.io/badge/version-2.0-cc85be?style=flat-square&labelColor=24292f" alt="Version 2.0"></a>
+  <a href="https://builtbybit.com/resources/xauctionhouse.103084/"><img src="https://img.shields.io/badge/version-2.1-cc85be?style=flat-square&labelColor=24292f" alt="Version 2.1"></a>
   <img src="https://img.shields.io/badge/Paper-1.21.1%2B-57606a?style=flat-square&labelColor=24292f" alt="Paper 1.21.1+">
   <img src="https://img.shields.io/badge/Folia-supported-57606a?style=flat-square&labelColor=24292f" alt="Folia supported">
   <img src="https://img.shields.io/badge/Java-21%2B-57606a?style=flat-square&labelColor=24292f" alt="Java 21+">
-  <a href="https://github.com/Xyness/XCore"><img src="https://img.shields.io/badge/requires-XCore%202.0-4fb3a0?style=flat-square&labelColor=24292f" alt="Requires XCore 2.0"></a>
+  <a href="https://github.com/Xyness/XCore"><img src="https://img.shields.io/badge/requires-XCore%202.1.1-4fb3a0?style=flat-square&labelColor=24292f" alt="Requires XCore 2.1.1"></a>
 </p>
 
 <p align="center">
@@ -134,7 +134,7 @@ bans:
 
 ## Quick start
 
-1. **Install [XCore 2.0](https://github.com/Xyness/XCore) and Vault.** XCore is the free framework XAuctionHouse runs on: database, economy, sync, menus, dashboard, and XAuctionHouse 2.0 does not load on an older one. Vault is required, and the economy behind it can be XCore's own, which registers itself with Vault, or any other Vault economy.
+1. **Install [XCore 2.1.1](https://github.com/Xyness/XCore) and Vault.** XCore is the free framework XAuctionHouse runs on: database, economy, sync, menus, dashboard, and XAuctionHouse 2.1 does not load on an older one. Vault is required, and the economy behind it can be XCore's own, which registers itself with Vault, or any other Vault economy.
 2. **Put `XAuctionHouse.jar` in `plugins/`**, next to XCore.
 3. **Start the server.** XAuctionHouse writes its configuration, languages and menus to `plugins/XAuctionHouse/` and creates its tables in XCore's database. `/ah` opens the house; edit `config.yml`, then run `/ah reload`.
 
@@ -143,7 +143,7 @@ bans:
 
 ### Upgrading from 1.x
 
-XAuctionHouse used to live inside XCore as an addon. Since 2.0 it is a Paper plugin of its own: stop the server, replace XCore with 2.0, put the XAuctionHouse 2.0 jar in `plugins/` and delete the old one from `plugins/XCore/addons/`, then start. On that first start it moves its folder by itself, settings and data included:
+XAuctionHouse used to live inside XCore as an addon. Since 2.0 it is a Paper plugin of its own: stop the server, replace XCore with 2.1.1, put the XAuctionHouse 2.1 jar in `plugins/` and delete the old one from `plugins/XCore/addons/`, then start. On that first start it moves its folder by itself, settings and data included:
 
 > `Moved plugins/XCore/addons/XAuctionHouse/ to plugins/XAuctionHouse/: XAuctionHouse is a plugin since XCore 2.0, and its settings and data come with it.`
 
@@ -363,7 +363,7 @@ Every key, explained: [Configuration](https://celestis.dev/plugins/xauctionhouse
 
 ### Web dashboard
 
-XAuctionHouse adds its pages to XCore's dashboard: listings, expired items, sales, statistics, a Market page and a Bans page, and a player's listings, sales and purchases show on their dashboard profile. Cancelling a listing from the browser removes it from the in-game menu at once. A ban from the dashboard carries the name of the admin signed in, spares online staff under `exempt-admins`, tells the player and reaches the Discord admin webhook.
+XAuctionHouse adds its pages to XCore's dashboard: listings, expired items, sales, statistics, a Market page, a Bans page and the editor of its `config.yml`. A player's listings, sales and purchases show on their dashboard profile. Cancelling a listing from the browser removes it from the in-game menu at once. A ban from the dashboard carries the name of the admin signed in, spares online staff under `exempt-admins`, tells the player and reaches the Discord admin webhook.
 
 <details>
 <summary><b>Dashboard permissions</b></summary>
