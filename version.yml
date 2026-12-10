@@ -1,13 +1,11 @@
 # Version
-version: 2.1
+version: 2.1.1
 
 # Update date
-date: 30/11/2026
+date: 11/12/2026
 
 # Update notes
 update-notes:
-- "Needs XCore 2.1.1"
-- "New Configuration page in the dashboard, to edit config.yml from the browser"
-- "Menu buttons follow your menu files: move them anywhere and they keep working"
-- "A command of your own on a menu button does just that, without opening My Items as well"
-- "Where the confirm screen shows the item, and what replaces Confirm once it is gone, are set in confirm.yml"
+- "Runs on Minecraft 26.4"
+- "Seller payments respect the balance cap: what does not fit waits for their next login"
+- "Failed refunds and deliveries go to the XCore mailbox instead of being lost"
