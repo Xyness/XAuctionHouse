@@ -1,11 +1,11 @@
 # Version
-version: 2.1.1
+version: 2.2
 
 # Update date
-date: 11/12/2026
+date: 14/12/2026
 
 # Update notes
 update-notes:
-- "Runs on Minecraft 26.4"
-- "Seller payments respect the balance cap: what does not fit waits for their next login"
-- "Failed refunds and deliveries go to the XCore mailbox instead of being lost"
+- "Much lighter listing pages for players and the server"
+- "Dates stay right across servers in different time zones"
+- "Price history and alerts follow each currency"
