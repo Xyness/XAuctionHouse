@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>An auction house players actually browse: fixed prices or live auctions, any currency, one market for the whole network.</b>
+  <b>An auction house with fixed prices or live auctions, any currency, one market for the whole network.</b>
 </p>
 
 <p align="center">
@@ -105,7 +105,7 @@ The rate is the seller's, read from their permissions; when the seller is offlin
 
 | You type | What happens |
 |---|---|
-| `/ah price DIAMOND_SWORD` | Average, lowest, highest and last sale price over the past seven days, from what actually sold |
+| `/ah price DIAMOND_SWORD` | Average, lowest, highest and last sale price over the past seven days, from what sold |
 | `/ah price` | The same for the item in your hand |
 | `/ah alert add ELYTRA 50000` | You are told when an elytra is listed at 50,000 or less, offline players included |
 | `/ah buy ELYTRA 50000` | Buys the cheapest one at that price or under, through the usual confirmation |
