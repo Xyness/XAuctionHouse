@@ -107,7 +107,7 @@ The rate is the seller's, read from their permissions; when the seller is offlin
 |---|---|
 | `/ah price DIAMOND_SWORD` | Average, lowest, highest and last sale price over the past seven days, from what sold |
 | `/ah price` | The same for the item in your hand |
-| `/ah alert add ELYTRA 50000` | You are told when an elytra is listed at 50,000 or less, offline players included |
+| `/ah alert add ELYTRA 50000` | You are told when an elytra is listed at 50,000 or less, or at your next join if you were offline |
 | `/ah buy ELYTRA 50000` | Buys the cheapest one at that price or under, through the usual confirmation |
 
 A favorite watches an item that exists; an alert watches for one that does not yet. Alerts are checked when a listing is created, so they cost nothing until one matches, and each player can hold ten by default. The window behind `/ah price` is `price-history.days`, and the same figures feed a Market page on the dashboard, which ranks materials by volume.
@@ -264,7 +264,7 @@ auction:
     - threshold: -1          # fallback
       values: [1000, 10000, 50000]
 
-blocked-materials: [ELYTRA]
+blocked-materials: [ELYTRA]  # case does not matter, as in restricted-materials
 blocked-names: [fuck]
 blocked-anvil-names: [fuck]
 restricted-materials: []  # listing one needs ah.sell.<material>
@@ -325,7 +325,7 @@ server-listings:
 
 <br>
 
-Eight screens, each in its own file in `plugins/XAuctionHouse/guis/`. The four browsing screens share one implementation, load their listings off the main thread on every open and every page turn, and redraw in place when a sort or a filter changes.
+Seven screens, each in its own file in `plugins/XAuctionHouse/guis/`. The four browsing screens share one implementation, load their listings off the main thread on every open and every page turn, and redraw in place when a sort or a filter changes.
 
 | File | Screen |
 |---|---|
@@ -335,8 +335,7 @@ Eight screens, each in its own file in `plugins/XAuctionHouse/guis/`. The four b
 | `search.yml` | Search results, plus ClearSearch |
 | `player_auction.yml` | Admin view of a player |
 | `viewer.yml` | Shulker viewer |
-| `bid_amount.yml` | Bid selector (Plus1/10/100, Minus1/10/100, Display, Back, Confirm) |
-| `bid_confirm.yml` | Bid confirmation |
+| `bid_amount.yml` | Bid selector, whose Confirm button is the bid's confirmation (Plus1/10/100, Minus1/10/100, Display, Back, Confirm) |
 
 Items accept `material`, `target-title`, `target-lore`, `target-button-on` and `off`, `permission`, `sound`, `custom_model_data_value`, `item_model_key` and `actions`.
 
@@ -363,7 +362,7 @@ Every key, explained: [Configuration](https://celestis.dev/plugins/xauctionhouse
 
 ### Web dashboard
 
-XAuctionHouse adds its pages to XCore's dashboard: listings, expired items, sales, statistics, a Market page, a Bans page and the editor of its `config.yml`. A player's listings, sales and purchases show on their dashboard profile. Cancelling a listing from the browser removes it from the in-game menu at once. A ban from the dashboard carries the name of the admin signed in, spares online staff under `exempt-admins`, tells the player and reaches the Discord admin webhook.
+XAuctionHouse adds its pages to XCore's dashboard: listings, expired items, sales, statistics, a Market page, a Bans page and the editor of its `config.yml`. A player's listings, sales and purchases show on their dashboard profile. Cancelling a listing from the browser removes it from the in-game menu at once. A ban from the dashboard carries the name of the admin signed in, spares online and offline staff under `exempt-admins`, tells the player and reaches the Discord admin webhook.
 
 <details>
 <summary><b>Dashboard permissions</b></summary>
